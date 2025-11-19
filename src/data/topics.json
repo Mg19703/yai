@@ -1,0 +1,400 @@
+{
+  "topics": [
+    {
+      "id": "climate",
+      "name": "Climate",
+      "icon": "🌍",
+      "questions": {
+        "q1": {
+          "prompt": "What feels most important when you think about climate change?",
+          "type": "single",
+          "options": [
+            { "id": "protect_future", "label": "Protecting nature for future generations" },
+            { "id": "tech_solutions", "label": "Finding practical, tech-driven solutions" },
+            { "id": "balance_growth", "label": "Balancing economic growth with sustainability" },
+            { "id": "understanding", "label": "Understanding what's really effective" }
+          ]
+        },
+        "q2": {
+          "prompt": "What are you most curious about?",
+          "type": "single",
+          "options": [
+            { "id": "individual_choices", "label": "How individual choices matter" },
+            { "id": "policies", "label": "How policies actually work" },
+            { "id": "doubt_science", "label": "Why some people doubt climate science" },
+            { "id": "global_cooperation", "label": "How we can cooperate globally" }
+          ]
+        },
+        "q3": {
+          "prompt": "How certain do you feel in your current view?",
+          "type": "slider",
+          "min": 1,
+          "max": 5,
+          "labels": ["Very uncertain — still learning", "Very certain — my view is firm"]
+        },
+        "q4": {
+          "prompt": "What kind of conversation would you prefer?",
+          "type": "single",
+          "options": [
+            { "id": "reflective", "label": "Reflective and exploratory" },
+            { "id": "collaborative", "label": "Collaborative exploration" },
+            { "id": "story_based", "label": "Story-based sharing" },
+            { "id": "data_informed", "label": "Data-driven exchange" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "speech",
+      "name": "Free Speech",
+      "icon": "🗣️",
+      "questions": {
+        "q1": {
+          "prompt": "What feels most important when you think about free speech?",
+          "type": "single",
+          "options": [
+            { "id": "protect_expression", "label": "Protecting expression, even if offensive" },
+            { "id": "safeguard_harm", "label": "Safeguarding people from targeted harm" },
+            { "id": "balance_fair", "label": "Finding the right boundaries between the two" },
+            { "id": "still_forming", "label": "I'm still forming my view" }
+          ]
+        },
+        "q2": {
+          "prompt": "What are you most curious about?",
+          "type": "single",
+          "options": [
+            { "id": "universities", "label": "How universities handle speech issues" },
+            { "id": "platform_role", "label": "The role of social media platforms" },
+            { "id": "cultural_views", "label": "How different cultures define \"harmful speech\"" },
+            { "id": "history", "label": "Historical perspectives on censorship" }
+          ]
+        },
+        "q3": {
+          "prompt": "How certain do you feel about your view?",
+          "type": "slider",
+          "min": 1,
+          "max": 5,
+          "labels": ["Still learning", "Very certain"]
+        },
+        "q4": {
+          "prompt": "What kind of conversation would you prefer?",
+          "type": "single",
+          "options": [
+            { "id": "reflective", "label": "Reflective" },
+            { "id": "analytical", "label": "Analytical" },
+            { "id": "structured", "label": "Structured exchange" },
+            { "id": "listening_first", "label": "Listening-first" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ai_ethics",
+      "name": "AI & Ethics",
+      "icon": "🤖",
+      "questions": {
+        "q1": {
+          "prompt": "When you think about AI, what concerns or excites you most?",
+          "type": "single",
+          "options": [
+            { "id": "innovation", "label": "Innovation and progress" },
+            { "id": "ethical_guardrails", "label": "Ethical guardrails and accountability" },
+            { "id": "jobs_society", "label": "Impacts on jobs and society" },
+            { "id": "human_meaning", "label": "Human meaning and creativity in an AI world" }
+          ]
+        },
+        "q2": {
+          "prompt": "What are you most curious about?",
+          "type": "single",
+          "options": [
+            { "id": "solve_problems", "label": "How AI can help solve human problems" },
+            { "id": "bias_autonomy", "label": "Whether AI could develop bias or autonomy" },
+            { "id": "ethical_principles", "label": "What ethical principles should guide it" },
+            { "id": "human_adaptation", "label": "How humans will adapt in the long run" }
+          ]
+        },
+        "q3": {
+          "prompt": "How certain do you feel in your current view?",
+          "type": "slider",
+          "min": 1,
+          "max": 5,
+          "labels": ["Still learning", "Very certain"]
+        },
+        "q4": {
+          "prompt": "What kind of conversation would you prefer?",
+          "type": "single",
+          "options": [
+            { "id": "exploratory", "label": "Exploratory" },
+            { "id": "philosophical", "label": "Philosophical" },
+            { "id": "technical", "label": "Technical" },
+            { "id": "practical", "label": "Practical" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "faith",
+      "name": "Faith & Belief",
+      "icon": "🙏",
+      "questions": {
+        "q1": {
+          "prompt": "What feels most important about faith and belief?",
+          "type": "single",
+          "options": [
+            { "id": "moral_grounding", "label": "Finding moral grounding or purpose" },
+            { "id": "respect_freedom", "label": "Respecting others' freedom to believe differently" },
+            { "id": "exploring_spirituality", "label": "Exploring spirituality without institutions" },
+            { "id": "shape_identity", "label": "Understanding how beliefs shape identity" }
+          ]
+        },
+        "q2": {
+          "prompt": "What are you most curious about?",
+          "type": "single",
+          "options": [
+            { "id": "science_coexist", "label": "How belief and science can coexist" },
+            { "id": "together_divides", "label": "Why faith brings people together — or divides them" },
+            { "id": "religious_differences", "label": "How to talk across religious differences" },
+            { "id": "doubt_faith", "label": "Personal stories of doubt and faith" }
+          ]
+        },
+        "q3": {
+          "prompt": "How certain do you feel in your current view?",
+          "type": "slider",
+          "min": 1,
+          "max": 5,
+          "labels": ["Still learning", "Very certain"]
+        },
+        "q4": {
+          "prompt": "What kind of conversation would you prefer?",
+          "type": "single",
+          "options": [
+            { "id": "personal_stories", "label": "Personal stories" },
+            { "id": "comparative", "label": "Comparative" },
+            { "id": "quiet_reflection", "label": "Quiet reflection" },
+            { "id": "analytical", "label": "Analytical" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gender",
+      "name": "Gender & Identity",
+      "icon": "👥",
+      "questions": {
+        "q1": {
+          "prompt": "What feels most important to you when discussing gender and identity?",
+          "type": "single",
+          "options": [
+            { "id": "equality_inclusion", "label": "Ensuring equality and inclusion" },
+            { "id": "shared_norms", "label": "Preserving shared norms and clarity" },
+            { "id": "identity_evolves", "label": "Understanding how identity evolves" },
+            { "id": "different_experiences", "label": "Learning how people experience gender differently" }
+          ]
+        },
+        "q2": {
+          "prompt": "What are you most curious about?",
+          "type": "single",
+          "options": [
+            { "id": "cultural_norms", "label": "How gender norms vary across cultures" },
+            { "id": "unlike_myself", "label": "The experiences of people unlike myself" },
+            { "id": "language_policy", "label": "How language and policy intersect" },
+            { "id": "biology_society", "label": "The role of biology vs. society" }
+          ]
+        },
+        "q3": {
+          "prompt": "How certain do you feel in your current view?",
+          "type": "slider",
+          "min": 1,
+          "max": 5,
+          "labels": ["Still learning", "Very certain"]
+        },
+        "q4": {
+          "prompt": "What kind of conversation would you prefer?",
+          "type": "single",
+          "options": [
+            { "id": "story_based", "label": "Story-based" },
+            { "id": "respectful", "label": "Respectful exchange" },
+            { "id": "curious_qa", "label": "Curious Q&A" },
+            { "id": "research_driven", "label": "Research-driven" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "migration",
+      "name": "Migration",
+      "icon": "🌎",
+      "questions": {
+        "q1": {
+          "prompt": "What feels most important when you think about migration?",
+          "type": "single",
+          "options": [
+            { "id": "compassion", "label": "Compassion for those seeking safety or opportunity" },
+            { "id": "stability_law", "label": "National stability and rule of law" },
+            { "id": "fairness", "label": "Fairness to both migrants and citizens" },
+            { "id": "global_causes", "label": "Understanding global causes of movement" }
+          ]
+        },
+        "q2": {
+          "prompt": "What are you most curious about?",
+          "type": "single",
+          "options": [
+            { "id": "drives_migration", "label": "What drives people to migrate" },
+            { "id": "economy_effects", "label": "How immigration affects economies" },
+            { "id": "integration", "label": "Cultural integration experiences" },
+            { "id": "compassion_security", "label": "How to balance compassion with security" }
+          ]
+        },
+        "q3": {
+          "prompt": "How certain do you feel in your current view?",
+          "type": "slider",
+          "min": 1,
+          "max": 5,
+          "labels": ["Still learning", "Very certain"]
+        },
+        "q4": {
+          "prompt": "What kind of conversation would you prefer?",
+          "type": "single",
+          "options": [
+            { "id": "policy_talk", "label": "Policy talk" },
+            { "id": "human_stories", "label": "Human stories" },
+            { "id": "philosophical", "label": "Philosophical" },
+            { "id": "historical", "label": "Historical" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "icon": "📚",
+      "questions": {
+        "q1": {
+          "prompt": "What matters most to you about education?",
+          "type": "single",
+          "options": [
+            { "id": "critical_thinking", "label": "Building critical thinking and creativity" },
+            { "id": "equal_opportunity", "label": "Equal opportunity for all students" },
+            { "id": "standards", "label": "Maintaining standards and discipline" },
+            { "id": "global_citizens", "label": "Preparing global citizens" }
+          ]
+        },
+        "q2": {
+          "prompt": "What are you most curious about?",
+          "type": "single",
+          "options": [
+            { "id": "systems_differ", "label": "How education systems differ" },
+            { "id": "tech_ai", "label": "The role of technology and AI in classrooms" },
+            { "id": "values_taught", "label": "How values are taught in schools" },
+            { "id": "reduce_polarization", "label": "How to reduce polarization in education" }
+          ]
+        },
+        "q3": {
+          "prompt": "How certain do you feel in your current view?",
+          "type": "slider",
+          "min": 1,
+          "max": 5,
+          "labels": ["Still learning", "Very certain"]
+        },
+        "q4": {
+          "prompt": "What kind of conversation would you prefer?",
+          "type": "single",
+          "options": [
+            { "id": "collaborative", "label": "Collaborative problem-solving" },
+            { "id": "reflective", "label": "Reflective" },
+            { "id": "evidence_based", "label": "Evidence-based" },
+            { "id": "story_driven", "label": "Story-driven" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "democracy",
+      "name": "Politics & Democracy",
+      "icon": "🏛️",
+      "questions": {
+        "q1": {
+          "prompt": "What feels most important about democracy?",
+          "type": "single",
+          "options": [
+            { "id": "protect_freedoms", "label": "Protecting freedoms and institutions" },
+            { "id": "fairness_equality", "label": "Ensuring fairness and equality" },
+            { "id": "dialogue", "label": "Strengthening dialogue across divides" },
+            { "id": "systems_evolve", "label": "Understanding how systems evolve" }
+          ]
+        },
+        "q2": {
+          "prompt": "What are you most curious about?",
+          "type": "single",
+          "options": [
+            { "id": "trust_distrust", "label": "Why people trust or distrust democracy" },
+            { "id": "representative", "label": "How to make elections more representative" },
+            { "id": "media_shapes", "label": "How media shapes political perceptions" },
+            { "id": "cross_party", "label": "How to have better cross-party dialogue" }
+          ]
+        },
+        "q3": {
+          "prompt": "How certain do you feel in your current view?",
+          "type": "slider",
+          "min": 1,
+          "max": 5,
+          "labels": ["Still learning", "Very certain"]
+        },
+        "q4": {
+          "prompt": "What kind of conversation would you prefer?",
+          "type": "single",
+          "options": [
+            { "id": "collaborative", "label": "Collaborative" },
+            { "id": "philosophical", "label": "Philosophical" },
+            { "id": "data_driven", "label": "Data-driven" },
+            { "id": "story_based", "label": "Story-based" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "privacy",
+      "name": "Tech & Privacy",
+      "icon": "🔒",
+      "questions": {
+        "q1": {
+          "prompt": "What concerns you most about technology's impact?",
+          "type": "single",
+          "options": [
+            { "id": "privacy_autonomy", "label": "Protecting privacy and autonomy" },
+            { "id": "innovation", "label": "Innovation and efficiency" },
+            { "id": "balance_freedom", "label": "Balancing safety with freedom" },
+            { "id": "social_effects", "label": "Understanding long-term social effects" }
+          ]
+        },
+        "q2": {
+          "prompt": "What are you most curious about?",
+          "type": "single",
+          "options": [
+            { "id": "data_use", "label": "How companies use our data" },
+            { "id": "attention_wellbeing", "label": "How technology shapes attention and well-being" },
+            { "id": "regulation", "label": "The role of government regulation" },
+            { "id": "human_values", "label": "How to design tech for human values" }
+          ]
+        },
+        "q3": {
+          "prompt": "How certain do you feel in your current view?",
+          "type": "slider",
+          "min": 1,
+          "max": 5,
+          "labels": ["Still learning", "Very certain"]
+        },
+        "q4": {
+          "prompt": "What kind of conversation would you prefer?",
+          "type": "single",
+          "options": [
+            { "id": "ethical", "label": "Ethical" },
+            { "id": "analytical", "label": "Analytical" },
+            { "id": "user_experience", "label": "User-experience" },
+            { "id": "structured", "label": "Structured exchange" }
+          ]
+        }
+      }
+    }
+  ]
+}

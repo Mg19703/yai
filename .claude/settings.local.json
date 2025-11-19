@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/mghaf/Downloads/**)",
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "Bash(npm run dev)",
+      "Read(//var/folders/q6/jzmwkqyx24zbvyc87ng6lx2m0000gq/T/TemporaryItems/NSIRD_screencaptureui_7D6BCN/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

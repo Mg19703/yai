@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Color palette */
+  --color-ink-900: #111318;
+  --color-slate-700: #344054;
+  --color-mist-100: #F3F5F7;
+  --color-yblue-500: #3A7AFE;
+  --color-sage-400: #70BFA1;
+  --color-amber-400: #FBBF24;
+  --color-rose-400: #FB7185;
+
+  /* Typography */
+  --font-sans: 'Inter', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', sans-serif;
+
+  /* Spacing & Sizing */
+  --radius-y: 12px;
+  --radius-y-lg: 16px;
+
+  /* Transitions */
+  --transition-smooth: 150ms ease-in-out;
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+
+  body {
+    @apply bg-mist-100 text-slate-700 antialiased;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-ink-900 font-semibold;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl;
+  }
+
+  h3 {
+    @apply text-2xl;
+  }
+}
+
+@layer components {
+  /* Focus styles for accessibility */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-yblue-500 focus:ring-offset-2;
+  }
+
+  /* Button styles */
+  .btn {
+    @apply px-6 py-3 rounded-y font-medium transition-all duration-200 ease-smooth focus-ring;
+  }
+
+  .btn-primary {
+    @apply bg-yblue-500 text-white hover:bg-blue-600 active:bg-blue-700;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-slate-700 border border-gray-300 hover:bg-gray-50;
+  }
+
+  /* Card styles */
+  .card {
+    @apply bg-white rounded-y-lg p-6 shadow-sm;
+  }
+
+  /* Input styles */
+  .input {
+    @apply w-full px-4 py-3 rounded-y border border-gray-300 focus-ring transition-colors duration-200;
+  }
+
+  /* Chip styles */
+  .chip {
+    @apply inline-flex items-center px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 cursor-pointer;
+  }
+
+  .chip-unselected {
+    @apply bg-white text-slate-700 border border-gray-300 hover:border-yblue-500 hover:bg-blue-50;
+  }
+
+  .chip-selected {
+    @apply bg-yblue-500 text-white border border-yblue-500;
+  }
+}
+
+@layer utilities {
+  /* Fade in animation for steps */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fadeInUp 0.3s ease-out;
+  }
+
+  /* Reduce motion for users who prefer it */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

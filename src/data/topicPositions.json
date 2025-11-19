@@ -1,0 +1,268 @@
+{
+  "immigration": {
+    "question": "Where do you stand?",
+    "leftLabel": "Open pathways to citizenship",
+    "leftDescription": "More welcoming policies",
+    "rightLabel": "Strict border enforcement",
+    "rightDescription": "Reduced immigration"
+  },
+  "criminal_justice": {
+    "question": "Where do you stand?",
+    "leftLabel": "Reform & rehabilitation focus",
+    "leftDescription": "Reduce incarceration",
+    "rightLabel": "Law & order emphasis",
+    "rightDescription": "Tough on crime"
+  },
+  "education": {
+    "question": "Where do you stand?",
+    "leftLabel": "Strong public school funding",
+    "leftDescription": "Universal quality education",
+    "rightLabel": "School choice & privatization",
+    "rightDescription": "Charter/private options"
+  },
+  "healthcare": {
+    "question": "Where do you stand?",
+    "leftLabel": "Universal government system",
+    "leftDescription": "Single-payer/Medicare for All",
+    "rightLabel": "Private market-based",
+    "rightDescription": "Individual insurance choice"
+  },
+  "housing": {
+    "question": "Where do you stand?",
+    "leftLabel": "Government housing programs",
+    "leftDescription": "Public housing investment",
+    "rightLabel": "Market-driven solutions",
+    "rightDescription": "Zoning deregulation"
+  },
+  "gender_identity": {
+    "question": "Where do you stand?",
+    "leftLabel": "Expand gender recognition",
+    "leftDescription": "Trans rights protections",
+    "rightLabel": "Traditional binary framework",
+    "rightDescription": "Biological sex basis"
+  },
+  "religion": {
+    "question": "Where do you stand?",
+    "leftLabel": "Strict church-state separation",
+    "leftDescription": "Secular institutions",
+    "rightLabel": "Faith in public life",
+    "rightDescription": "Religious values influence"
+  },
+  "family": {
+    "question": "Where do you stand?",
+    "leftLabel": "Diverse family models",
+    "leftDescription": "Equal recognition for all",
+    "rightLabel": "Traditional family emphasis",
+    "rightDescription": "Nuclear family priority"
+  },
+  "electoral_systems": {
+    "question": "Where do you stand?",
+    "leftLabel": "Expand voting access",
+    "leftDescription": "Same-day/automatic registration",
+    "rightLabel": "Ensure election security",
+    "rightDescription": "Voter ID & verification"
+  },
+  "role_government": {
+    "question": "Where do you stand?",
+    "leftLabel": "Active government role",
+    "leftDescription": "Solve societal problems",
+    "rightLabel": "Limited government",
+    "rightDescription": "Individual/market solutions"
+  },
+  "taxation": {
+    "question": "Where do you stand?",
+    "leftLabel": "Progressive taxation",
+    "leftDescription": "Tax wealthy more, fund services",
+    "rightLabel": "Lower taxes",
+    "rightDescription": "Flat tax, limited spending"
+  },
+  "regulation": {
+    "question": "Where do you stand?",
+    "leftLabel": "Strong regulations",
+    "leftDescription": "Protect workers/consumers/environment",
+    "rightLabel": "Free market approach",
+    "rightDescription": "Minimal government interference"
+  },
+  "foreign_policy": {
+    "question": "Where do you stand?",
+    "leftLabel": "Diplomacy & cooperation",
+    "leftDescription": "International partnerships",
+    "rightLabel": "Military strength focus",
+    "rightDescription": "America First"
+  },
+  "economic_systems": {
+    "question": "Where do you stand?",
+    "leftLabel": "Democratic socialism",
+    "leftDescription": "Worker ownership, strong safety nets",
+    "rightLabel": "Free market capitalism",
+    "rightDescription": "Entrepreneurship, limited intervention"
+  },
+  "wealth_inequality": {
+    "question": "Where do you stand?",
+    "leftLabel": "Reduce inequality",
+    "leftDescription": "Wealth redistribution, cap top incomes",
+    "rightLabel": "Reward achievement",
+    "rightDescription": "Merit-based, unlimited earning"
+  },
+  "labor_rights": {
+    "question": "Where do you stand?",
+    "leftLabel": "Strong union protections",
+    "leftDescription": "Collective bargaining",
+    "rightLabel": "Flexible labor markets",
+    "rightDescription": "Right-to-work, individual negotiation"
+  },
+  "corporate_power": {
+    "question": "Where do you stand?",
+    "leftLabel": "Break up monopolies",
+    "leftDescription": "Regulate big business",
+    "rightLabel": "Allow market dominance",
+    "rightDescription": "Business innovation freedom"
+  },
+  "ubi": {
+    "question": "Where do you stand?",
+    "leftLabel": "Guaranteed income for all",
+    "leftDescription": "No strings attached",
+    "rightLabel": "Work-based welfare only",
+    "rightDescription": "Employment requirement"
+  },
+  "ai_automation": {
+    "question": "Where do you stand?",
+    "leftLabel": "Strict AI regulation",
+    "leftDescription": "Safety first, job protection",
+    "rightLabel": "Innovation freedom",
+    "rightDescription": "Develop rapidly, market adaptation"
+  },
+  "privacy_surveillance": {
+    "question": "Where do you stand?",
+    "leftLabel": "Strong privacy protections",
+    "leftDescription": "Limit data collection, encryption rights",
+    "rightLabel": "Security through monitoring",
+    "rightDescription": "Accept surveillance, law enforcement access"
+  },
+  "social_media": {
+    "question": "Where do you stand?",
+    "leftLabel": "Heavily regulate platforms",
+    "leftDescription": "Content moderation, break up monopolies",
+    "rightLabel": "Self-regulation",
+    "rightDescription": "Free speech priority, platform freedom"
+  },
+  "tech_regulation": {
+    "question": "Where do you stand?",
+    "leftLabel": "Proactive regulation",
+    "leftDescription": "Prevent harms, government oversight",
+    "rightLabel": "Light-touch approach",
+    "rightDescription": "Let innovation lead, self-governance"
+  },
+  "digital_rights": {
+    "question": "Where do you stand?",
+    "leftLabel": "Internet as public utility",
+    "leftDescription": "Net neutrality, universal access",
+    "rightLabel": "Private service",
+    "rightDescription": "ISP freedom, market-based access"
+  },
+  "climate_change": {
+    "question": "Where do you stand?",
+    "leftLabel": "Aggressive government action",
+    "leftDescription": "Green New Deal, rapid transition",
+    "rightLabel": "Market-based solutions",
+    "rightDescription": "Carbon pricing, gradual adaptation"
+  },
+  "energy_policy": {
+    "question": "Where do you stand?",
+    "leftLabel": "Renewable energy transition",
+    "leftDescription": "Phase out fossils, government investment",
+    "rightLabel": "All-of-the-above approach",
+    "rightDescription": "Include nuclear/gas, market decides"
+  },
+  "conservation": {
+    "question": "Where do you stand?",
+    "leftLabel": "Strict protection & expansion",
+    "leftDescription": "Expand protected lands",
+    "rightLabel": "Balance with development",
+    "rightDescription": "Resource extraction, economic considerations"
+  },
+  "urban_planning": {
+    "question": "Where do you stand?",
+    "leftLabel": "Smart growth & density",
+    "leftDescription": "Public transit, mixed-use zoning",
+    "rightLabel": "Suburban expansion",
+    "rightDescription": "Car-centric, single-family priority"
+  },
+  "sustainability": {
+    "question": "Where do you stand?",
+    "leftLabel": "Prioritize sustainability",
+    "leftDescription": "Degrowth if necessary, environmental limits",
+    "rightLabel": "Prioritize economic growth",
+    "rightDescription": "Growth solves problems, innovation removes limits"
+  },
+  "abortion": {
+    "question": "Where do you stand?",
+    "leftLabel": "Unrestricted access",
+    "leftDescription": "Reproductive autonomy, no limits",
+    "rightLabel": "Significant restrictions",
+    "rightDescription": "Protect fetal life, legal limitations"
+  },
+  "end_of_life": {
+    "question": "Where do you stand?",
+    "leftLabel": "Right to choose death",
+    "leftDescription": "Medical aid in dying, personal autonomy",
+    "rightLabel": "Preserve life",
+    "rightDescription": "Palliative care only, sanctity of life"
+  },
+  "animal_rights": {
+    "question": "Where do you stand?",
+    "leftLabel": "Strong animal protections",
+    "leftDescription": "End factory farming, animal personhood",
+    "rightLabel": "Human needs priority",
+    "rightDescription": "Traditional agriculture, property status"
+  },
+  "free_speech": {
+    "question": "Where do you stand?",
+    "leftLabel": "Regulate harmful speech",
+    "leftDescription": "Hate speech laws, platform accountability",
+    "rightLabel": "Protect nearly all speech",
+    "rightDescription": "Minimal restrictions, free expression"
+  },
+  "gun_rights": {
+    "question": "Where do you stand?",
+    "leftLabel": "Strict gun control",
+    "leftDescription": "Assault weapon bans, universal background checks",
+    "rightLabel": "Protect gun rights",
+    "rightDescription": "Minimal restrictions, Second Amendment priority"
+  },
+  "international_relations": {
+    "question": "Where do you stand?",
+    "leftLabel": "Global cooperation",
+    "leftDescription": "Strengthen alliances, international law",
+    "rightLabel": "National sovereignty",
+    "rightDescription": "America First, bilateral deals"
+  },
+  "racial_justice": {
+    "question": "Where do you stand?",
+    "leftLabel": "Systemic change needed",
+    "leftDescription": "Address structural racism, reparations consideration",
+    "rightLabel": "Equal treatment sufficient",
+    "rightDescription": "Colorblind approach, individual opportunity"
+  },
+  "colonialism": {
+    "question": "Where do you stand?",
+    "leftLabel": "Historical redress",
+    "leftDescription": "Reparations, decolonization efforts",
+    "rightLabel": "Move forward",
+    "rightDescription": "Past is past, current equality focus"
+  },
+  "refugee_asylum": {
+    "question": "Where do you stand?",
+    "leftLabel": "Generous refugee admission",
+    "leftDescription": "Humanitarian obligation, expanded asylum",
+    "rightLabel": "Strict limits",
+    "rightDescription": "National security first, limited acceptance"
+  },
+  "global_inequality": {
+    "question": "Where do you stand?",
+    "leftLabel": "Rich nations owe support",
+    "leftDescription": "Foreign aid expansion, fair trade",
+    "rightLabel": "Each nation responsible",
+    "rightDescription": "Reduce aid, free trade"
+  }
+}

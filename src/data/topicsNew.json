@@ -1,0 +1,91 @@
+{
+  "categories": [
+    {
+      "id": "society_culture",
+      "name": "Society & Culture",
+      "icon": "👥",
+      "topics": [
+        { "id": "immigration", "name": "Immigration & Border Policy" },
+        { "id": "criminal_justice", "name": "Criminal Justice & Policing" },
+        { "id": "education", "name": "Education Systems" },
+        { "id": "healthcare", "name": "Healthcare Access" },
+        { "id": "housing", "name": "Housing & Homelessness" },
+        { "id": "gender_identity", "name": "Gender & Identity" },
+        { "id": "religion", "name": "Religion & Secularism" },
+        { "id": "family", "name": "Family Structures" }
+      ]
+    },
+    {
+      "id": "politics_governance",
+      "name": "Politics & Governance",
+      "icon": "🏛️",
+      "topics": [
+        { "id": "electoral_systems", "name": "Electoral Systems & Voting" },
+        { "id": "role_government", "name": "Role of Government" },
+        { "id": "taxation", "name": "Taxation & Public Spending" },
+        { "id": "regulation", "name": "Regulation vs Free Markets" },
+        { "id": "foreign_policy", "name": "Foreign Policy & Military" }
+      ]
+    },
+    {
+      "id": "economics_work",
+      "name": "Economics & Work",
+      "icon": "💼",
+      "topics": [
+        { "id": "economic_systems", "name": "Economic Systems (capitalism, socialism, etc.)" },
+        { "id": "wealth_inequality", "name": "Wealth & Inequality" },
+        { "id": "labor_rights", "name": "Labor Rights & Unions" },
+        { "id": "corporate_power", "name": "Corporate Power" },
+        { "id": "ubi", "name": "Universal Basic Income" }
+      ]
+    },
+    {
+      "id": "technology_ethics",
+      "name": "Technology & Ethics",
+      "icon": "🤖",
+      "topics": [
+        { "id": "ai_automation", "name": "AI & Automation" },
+        { "id": "privacy_surveillance", "name": "Privacy & Surveillance" },
+        { "id": "social_media", "name": "Social Media Impact" },
+        { "id": "tech_regulation", "name": "Tech Regulation" },
+        { "id": "digital_rights", "name": "Digital Rights" }
+      ]
+    },
+    {
+      "id": "environment_future",
+      "name": "Environment & Future",
+      "icon": "🌍",
+      "topics": [
+        { "id": "climate_change", "name": "Climate Change & Action" },
+        { "id": "energy_policy", "name": "Energy Policy" },
+        { "id": "conservation", "name": "Conservation & Biodiversity" },
+        { "id": "urban_planning", "name": "Urban Planning & Growth" },
+        { "id": "sustainability", "name": "Sustainability vs Growth" }
+      ]
+    },
+    {
+      "id": "rights_ethics",
+      "name": "Rights & Ethics",
+      "icon": "⚖️",
+      "topics": [
+        { "id": "abortion", "name": "Abortion & Reproductive Rights" },
+        { "id": "end_of_life", "name": "End-of-Life Decisions" },
+        { "id": "animal_rights", "name": "Animal Rights" },
+        { "id": "free_speech", "name": "Free Speech Boundaries" },
+        { "id": "gun_rights", "name": "Gun Rights & Regulation" }
+      ]
+    },
+    {
+      "id": "global_justice",
+      "name": "Global & Justice",
+      "icon": "🌐",
+      "topics": [
+        { "id": "international_relations", "name": "International Relations" },
+        { "id": "racial_justice", "name": "Racial Justice" },
+        { "id": "colonialism", "name": "Colonialism & Reparations" },
+        { "id": "refugee_asylum", "name": "Refugee & Asylum Policy" },
+        { "id": "global_inequality", "name": "Global Inequality" }
+      ]
+    }
+  ]
+}
